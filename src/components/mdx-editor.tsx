@@ -236,7 +236,7 @@ export function MdxEditor({ filePath, initialContent, backLink, title }: EditorP
               </section>
               
               <div className="py-10 text-center">
-                 <p className="text-[10px] font-bold text-zinc-300 dark:text-zinc-700 uppercase tracking-[0.3em]">Built with Passion by OpenBook</p>
+                 <p className="text-[10px] font-bold text-zinc-300 dark:text-zinc-700 uppercase tracking-[0.3em]">Built with Passion by MatGrid</p>
               </div>
             </div>
           </div>

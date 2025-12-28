@@ -9,7 +9,7 @@ export function ShareButton({ className }: { className?: string }) {
   const handleShare = async () => {
     const shareData = {
       title: document.title,
-      text: "分享自 OpenBook - 现代开源书籍框架",
+      text: "分享自 MatGrid - 现代矩阵式知识框架",
       url: window.location.href,
     }
 

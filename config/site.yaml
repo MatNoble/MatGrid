@@ -1,8 +1,8 @@
-name: OpenBook
-title: OpenBook - 现代开源书籍框架
-description: 基于 Next.js 和 Velite 的高性能、内容优先、对 AI 友好的在线书籍脚手架。
+name: MatGrid
+title: MatGrid - 现代矩阵式知识框架
+description: 基于 Next.js 的高性能、内容优先、对 AI 友好的多维知识矩阵脚手架。
 author: MatNoble
-url: https://openbook.vercel.app
+url: https://matgrid.vercel.app
 ui:
   heroTitleSize: large
 nav:
@@ -17,7 +17,7 @@ features:
   enableSearch: true
   enableTableOfContents: true
 logo:
-  text: OpenBook
+  text: MatGrid
   icon: logo
 footer:
-  copyright: © ${year} OpenBook. Built with Passion by MatNoble.
+  copyright: © ${year} MatGrid. Built with Passion by MatNoble.

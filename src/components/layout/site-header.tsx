@@ -50,11 +50,11 @@ export function SiteHeader() {
             )}
             <ShareButton />
             <Link
-              href="https://github.com/MatNoble/OpenBook"
+              href="https://github.com/MatNoble/MatGrid"
               target="_blank"
               rel="noreferrer"
               className="p-2 hover:bg-zinc-100 dark:hover:bg-zinc-800 rounded-full transition-colors"
-              title="Built with OpenBook"
+              title="Built with MatGrid"
             >
               <Icons.gitHub className="h-5 w-5" />
               <span className="sr-only">GitHub</span>
