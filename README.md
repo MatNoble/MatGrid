@@ -40,6 +40,20 @@ MatGrid is driven by a single YAML file:
    ```
 3. **Build**: Access `localhost:3000/studio` to start constructing your matrix.
 
+### 🔄 Staying Updated
+If you've cloned MatGrid to create your own book (e.g., `my-math-book`), you can still pull the latest framework updates:
+
+1. **Add Upstream Remote**:
+   ```bash
+   git remote add upstream https://github.com/MatNoble/MatGrid.git
+   ```
+2. **Pull Updates**:
+   ```bash
+   git fetch upstream
+   git merge upstream/main
+   ```
+*Tip: To avoid merge conflicts, try not to modify files in the `src/` directory directly. Use `site.yaml` for configuration and keep your content in its own directory within `content/`.*
+
 ### 👤 About Author
 **MatNoble** is a full-stack developer and mathematics enthusiast based in Shenzhen, China. 
 - **Expertise**: Web Technologies, LaTeX, Educational Tech, and Mathematical Visualization.
@@ -60,6 +74,20 @@ MatGrid is driven by a single YAML file:
 - **GEO 引擎优化**: 内置 JSON-LD 结构化数据，确保你的矩阵内容能被 AI 大模型（如 Perplexity, ChatGPT）精准索引。
 - **多维书架**: 支持同时管理多个知识领域，适合构建个人知识库或技术文档矩阵。
 - **Vercel 预设**: 针对 Vercel 部署进行了深度优化，开箱即用。
+
+### 🔄 同步更新
+如果你拉取了本项目作为底座进行创作（例如创建了 `my-math-book`），可以通过以下方式同步 MatGrid 框架的后续更新：
+
+1. **添加上游仓库**:
+   ```bash
+   git remote add upstream https://github.com/MatNoble/MatGrid.git
+   ```
+2. **获取并合并更新**:
+   ```bash
+   git fetch upstream
+   git merge upstream/main
+   ```
+*提示：为了减少合并冲突，建议尽量避免直接修改 `src/` 目录下的核心逻辑。通过 `site.yaml` 进行配置，并将你的书籍内容存放在 `content/` 下的独立子目录中。*
 
 ### 🛠 配置说明 (`config/site.yaml`)
 全站行为通过一个简单的 YAML 文件控制：
