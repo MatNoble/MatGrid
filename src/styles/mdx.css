@@ -1,0 +1,49 @@
+/* KaTeX 优化 */
+.katex-display {
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding: 1.5em 0;
+}
+
+/* 所有的代码块 */
+pre {
+    padding: 1.5rem;
+    border-radius: 1rem;
+    overflow-x: auto;
+    background-color: #09090b !important; /* Zinc-950 背景 */
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+}
+
+code {
+    font-family: 'Fira Code', 'Menlo', monospace;
+    font-size: 0.9em;
+}
+
+/* 链接交互优化 */
+.prose a {
+    text-decoration: none;
+    font-weight: 600;
+    transition: all 0.2s;
+    border-bottom: 1px solid transparent;
+}
+
+.prose a:hover {
+    color: hsl(var(--primary));
+    border-bottom-color: currentColor;
+}
+
+/* 块引用样式优化 */
+.prose blockquote {
+    font-style: italic;
+    border-left-width: 4px;
+    border-left-color: hsl(var(--border));
+    background-color: hsl(var(--muted)/0.3);
+    padding: 1rem 1.5rem;
+    border-radius: 0 0.5rem 0.5rem 0;
+}
+
+/* 移除 prose 中 h1 等的边距 */
+.prose :where(h1, h2, h3):not(:where([class~="not-prose"] *)) {
+    scroll-margin-top: 100px;
+}

@@ -1,0 +1,23 @@
+name: OpenBook
+title: OpenBook - 现代开源书籍框架
+description: 基于 Next.js 和 Velite 的高性能、内容优先、对 AI 友好的在线书籍脚手架。
+author: MatNoble
+url: https://openbook.vercel.app
+ui:
+  heroTitleSize: large
+nav:
+  - title: 首页
+    href: /
+  - title: 创作中心
+    href: /studio
+  - title: 官方指南
+    href: /guide
+features:
+  enableMath: true
+  enableSearch: true
+  enableTableOfContents: true
+logo:
+  text: OpenBook
+  icon: logo
+footer:
+  copyright: © ${year} OpenBook. Built with Passion by MatNoble.
